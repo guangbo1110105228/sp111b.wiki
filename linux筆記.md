@@ -2,7 +2,8 @@
 chatgpt、Centos7.3建置、管理與私服器架設實戰
 ***
 https://www.mropengate.com/2015/08/linux-linux.html
-
+***
+https://blog.gtwang.org/linux/unix-linux-find-command-examples/
 
 
 # Linux 作業系統 歷史與發展簡介
