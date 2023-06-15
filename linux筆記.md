@@ -1,5 +1,5 @@
-#Linux 作業系統 歷史與發展簡介
-##一、Linux 簡介
+# Linux 作業系統 歷史與發展簡介
+## 一、Linux 簡介
 
 Linux 是一個自由和開放源碼的操作系統，它是基於 UNIX 的設計理念和架構。Linux 的核心由芬蘭計算機科學家 Linus Torvalds 在 1991 年首次發佈。它是一個非常受歡迎的操作系統，被廣泛用於伺服器、桌面電腦、移動設備和嵌入式系統等領域。
 
@@ -22,7 +22,7 @@ Linux 是一個自由和開放源碼的操作系統，它是基於 UNIX 的設�
 ***
 
 
-##Linux的起源與歷史
+## Linux的起源與歷史
 
 Linux 的起源可以追溯到 1991 年，當時芬蘭計算機科學家 Linus Torvalds 在赫爾辛基大學就讀期間開始開發一個新的操作系統。他的目標是建立一個能在個人電腦上運行的 UNIX-like 系統。
 
@@ -38,10 +38,48 @@ Linux 的成功在很大程度上歸功於其開放源碼的特性、穩定性�
 
 到目前為止，Linux 已經發展成為一個龐大的社區項目，有數千個貢獻者和開發者參與其中。許多不同的 Linux 發行版（如 Ubuntu、Fedora、Debian、CentOS 等）提供了對 Linux 的包裝和發布，以滿足不同用戶的需求。
 
+# linux操作
+Ctrl + A >>> 移到最前
+Ctrl + E >>> 移到最後
+Ctrl + C >>> 中斷執行
+Ctrl + Z >>> 暫停執行
+Alt + D >>> 整行刪除
+Tab >>> 補齊檔名 (檔名相同時，再按一下可列出挑選)
+Ctrl + Alt + F1~F6 >>> 切換虛擬終端
 
+***
 
+超級使用者su
+![image](https://github.com/guangbo1110105228/sp111b/assets/113079532/b1e76294-0452-45fd-93b1-7e38b80abbe6)
 
+***
 
+ifconfig
+![image](https://github.com/guangbo1110105228/sp111b/assets/113079532/15350675-5ea4-43a9-8037-9e1d0cc2ca0a)
+
+***
+顯示當前工作目錄
+[user@localhost ~]$ pwd
+/home/user
+
+***
+切換目錄(Change directory)
+[user@localhost ~]$ cd /要換到的目錄
+[user@localhost ~]$ cd /tmp
+[user@localhost ~]$ cd /~ (家目錄)
+[user@localhost ~]$ cd - (上一個路徑)
+
+***
+執行當前目錄下的檔案
+[user@localhost ~]$ ./檔案
+
+***
+顯示當前檔案目錄(list)
+[user@localhost ~]$ ls
+
+***
+清除頁面
+[user@localhost ~]$ clear
 
 
 
