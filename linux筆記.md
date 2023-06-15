@@ -128,6 +128,11 @@ cp myfile.txt /path/to/destination 會將 myfile.txt 複製到指定目錄中，
 find /path/to/search -name myfile.txt 會在 /path/to/search 目錄下查找名為 myfile.txt 的檔案。
 ***
 # 進階檔案管理
+# 硬體設備管理
+# 使用者帳號管理
+# 系統行程管理
+# 系統管理工作
+## 後面五張筆記為手寫筆記放於word檔案中
 
 
 
