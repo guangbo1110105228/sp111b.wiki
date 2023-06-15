@@ -128,11 +128,26 @@ cp myfile.txt /path/to/destination 會將 myfile.txt 複製到指定目錄中，
 find /path/to/search -name myfile.txt 會在 /path/to/search 目錄下查找名為 myfile.txt 的檔案。
 ***
 # 進階檔案管理
+![image](https://github.com/guangbo1110105228/sp111b/assets/113079532/15742560-6dad-4e27-b2b6-2b490ca4b5ba)
+![image](https://github.com/guangbo1110105228/sp111b/assets/113079532/70881839-8e50-4db2-8091-83dc42753b66)
+
 # 硬體設備管理
+![image](https://github.com/guangbo1110105228/sp111b/assets/113079532/6f7ce64d-187f-4736-ad97-8729742a0e27)
+
 # 使用者帳號管理
+![image](https://github.com/guangbo1110105228/sp111b/assets/113079532/ce7e1f30-e4d1-457d-ac0a-607d539375b6)
+![image](https://github.com/guangbo1110105228/sp111b/assets/113079532/4c19ebe3-a625-400d-bfce-6907d78b9548)
+![image](https://github.com/guangbo1110105228/sp111b/assets/113079532/ee6cea79-8481-49bd-997f-17d0a82c2877)
+
 # 系統行程管理
+![image](https://github.com/guangbo1110105228/sp111b/assets/113079532/0db462f5-9b49-44ee-99e8-ac9b74da1716)
+![image](https://github.com/guangbo1110105228/sp111b/assets/113079532/f61cdce0-ab25-4a44-905c-fc1b35105cea)
+![image](https://github.com/guangbo1110105228/sp111b/assets/113079532/5466ea3e-91fc-4aea-bd26-08434db68406)
+
 # 系統管理工作
-## 後面五張筆記為手寫筆記放於word檔案中
+![image](https://github.com/guangbo1110105228/sp111b/assets/113079532/4f887a8d-b7be-4fb8-9905-f2e6108aec71)
+![image](https://github.com/guangbo1110105228/sp111b/assets/113079532/b7c7221e-c6f7-4e1d-b8a3-0402bbe99327)
+
 
 
 
