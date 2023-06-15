@@ -81,6 +81,70 @@ ifconfig
 清除頁面
 [user@localhost ~]$ clear
 
+***
+重開機
+[user@localhost ~]$ reboot
+
+***
+產生新檔案/更新時間戳記
+[user@localhost ~]$ touch a.txt
+
+***
+改變檔案模式 (+x:賦予可執行的權限)
+[user@localhost ~]$ chmod +x 檔案
+
+***
+Dump message ( | : pipe ; 前者的輸出，後者的輸入)
+[root@localhost user]# dmesg | more
+
+***
+更改主機名稱
+[root@localhost user]# hostnamectl set-hostname centos7-2
+[root@localhost user]# bash
+[root@centos7-2 user]#
+
+***
+# 檔案管理
+## 在 Linux 中，你可以使用多種命令和工具來進行檔案管理。以下是一些常用的檔案管理操作：
+### ls 命令列出目前目錄中的檔案和目錄。
+ls 會列出所有檔案和目錄，ls -l 會以詳細格式顯示檔案資訊，ls -a 會顯示隱藏的檔案和目錄。
+***
+### 切換目錄：使用 cd 命令可以切換工作目錄到指定的目錄。
+ex:cd /path/to/directory 會將工作目錄切換到 /path/to/directory。
+***
+### 創建目錄：使用 mkdir 命令可以創建新的目錄。
+mkdir mydir 會在目前目錄中創建名為 mydir 的目錄。
+***
+### 刪除檔案和目錄：使用 rm 命令可以刪除指定的檔案或目錄。
+rm myfile.txt 會刪除名為 myfile.txt 的檔案，rm -r mydir 會刪除名為 mydir 的目錄及其內容。
+***
+### 移動和重新命名檔案：使用 mv 命令可以移動檔案或將其重新命名。
+mv myfile.txt /path/to/destination 會將 myfile.txt 移動到指定目錄中，mv oldname.txt newname.txt 會將 oldname.txt 重新命名為 newname.txt。
+***
+### 複製檔案和目錄：使用 cp 命令可以複製檔案或目錄。
+cp myfile.txt /path/to/destination 會將 myfile.txt 複製到指定目錄中，cp -r mydir /path/to/destination 會複製 mydir 目錄及其內容到指定目錄中。
+***
+### 查找檔案：使用 find 命令可以根據指定的條件查找檔案。
+find /path/to/search -name myfile.txt 會在 /path/to/search 目錄下查找名為 myfile.txt 的檔案。
+***
+# 進階檔案管理
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
